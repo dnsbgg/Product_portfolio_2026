@@ -1,0 +1,28 @@
+.case-study-card {
+  list-style: none;
+}
+
+.case-study-card__link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.case-study-card__image {
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: var(--space-sm);
+}
+
+.case-study-card__title {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--text-lg);
+}
+
+.case-study-card__subtitle {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}

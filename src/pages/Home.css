@@ -1,0 +1,37 @@
+.hero {
+  padding-block: var(--space-3xl) var(--space-2xl);
+}
+
+.hero__name {
+  margin-bottom: var(--space-xs);
+}
+
+.hero__title {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.hero__intro {
+  max-width: var(--content-width-prose);
+  font-size: var(--text-lg);
+}
+
+.work {
+  padding-bottom: var(--space-3xl);
+}
+
+.work__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-xl);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 600px) {
+  .work__grid {
+    grid-template-columns: 1fr;
+  }
+}

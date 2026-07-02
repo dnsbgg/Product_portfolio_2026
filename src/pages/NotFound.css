@@ -1,0 +1,9 @@
+.not-found {
+  padding-block: var(--space-3xl);
+  text-align: center;
+}
+
+.not-found a {
+  display: inline-block;
+  margin-top: var(--space-md);
+}
